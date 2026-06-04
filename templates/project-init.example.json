@@ -1,0 +1,47 @@
+{
+  "$schema": "../references/project-init.schema.json",
+  "version": "0.4",
+  "identity": {
+    "nameZh": "智能采购管理系统",
+    "nameEn": "spms",
+    "groupId": "com.example.boot",
+    "artifactPrefix": "spms",
+    "javaPackage": "com.example.spms",
+    "version": "2026.03-jdk8-SNAPSHOT"
+  },
+  "backend": {
+    "action": "clone",
+    "source": "https://gitee.com/zhijiantianya/ruoyi-vue-pro.git",
+    "branch": "master",
+    "keepModules": ["system", "infra"],
+    "rename": true
+  },
+  "frontend": {
+    "admin": {
+      "action": "clone",
+      "source": "https://gitee.com/zhijiantianya/yudao-ui-admin-vue3.git",
+      "stack": "vue3-element-plus"
+    },
+    "member": {
+      "action": "skip",
+      "source": "https://gitee.com/zhijiantianya/yudao-mall-uniapp.git"
+    }
+  },
+  "aiCollab": {
+    "agents": ["qoder", "claude-code"],
+    "rulesSource": "<your-workspace>/rule/AGENTS.md",
+    "presetSkills": [
+      "read-drawio",
+      "get-ddl",
+      "api-auto-test",
+      "white-box-review"
+    ],
+    "presetMcp": ["gitnexus", "markitdown"]
+  },
+  "docs": {
+    "sddScaffold": true,
+    "meetingRecord": true,
+    "llmWiki": true
+  },
+  "location": "<your-workspace>/project/spms"
+}
