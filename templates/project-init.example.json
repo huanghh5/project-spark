@@ -32,7 +32,7 @@
     "rulesSource": "<your-workspace>/rule/AGENTS.md",
     "presetSkills": [
       "read-drawio",
-      "get-ddl",
+      "db-query"
       "api-auto-test",
       "white-box-review"
     ],

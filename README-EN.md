@@ -128,7 +128,7 @@ Two skills come pre-packaged in `bundled-skills/`:
 | Skill | Description | Requirement |
 |-------|-------------|-------------|
 | **read-drawio** | Parse and read Draw.io (.drawio) flowchart files | Python 3.8+ |
-| **get-ddl** | Extract DDL from Oracle database tables | Python 3.8+ + `oracledb` |
+| **db-query** | Oracle general query — DDL / data / count / describe / search tables | Python 3.8+ + `oracledb` |
 
 ---
 

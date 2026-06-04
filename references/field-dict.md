@@ -106,12 +106,12 @@
 - **类型**：string[]
 - **可选**：
   - `read-drawio` — 读取 .drawio 流程图
-  - `get-ddl` — DDL 反向提取
+  - `db-query` — Oracle 通用查询（DDL/数据/行数/字段）
   - `api-auto-test` — API 自动化测试
   - `white-box-review` — AI 白盒审查
   - `project-progress` — 项目进度监控
   - `generate-test-cases` — 测试用例生成
-- **默认**：`["read-drawio", "get-ddl", "api-auto-test", "white-box-review"]`
+- **默认**：`["read-drawio", "db-query", "api-auto-test", "white-box-review"]`
 
 ### 3.4 `aiCollab.presetMcp`（预装 MCP）
 - **类型**：string[]

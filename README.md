@@ -109,9 +109,9 @@ project-spark/
     │   ├── SKILL.md / REFERENCE.md / EXAMPLES.md
     │   ├── scripts/read_drawio.py
     │   └── templates/
-    └── get-ddl/                      ← Oracle DDL 反向提取
+    └── db-query/                      ← Oracle 通用查询（DDL/数据/行数/字段/搜索）
         ├── SKILL.md
-        └── scripts/get_ddl.py
+        └── scripts/db_query.py
 ```
 
 ---

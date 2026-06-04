@@ -34,7 +34,7 @@
 
 阶段 2 (编码 Agent A):
   读 2.0需求分析/订单模块设计方案.md
-  读 order 表 DDL (via get-ddl)
+  读 order 表 DDL (via db-query)
   → 编写 Controller + Service + Mapper
   → 提交代码
 

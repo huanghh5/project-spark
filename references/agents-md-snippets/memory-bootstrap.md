@@ -30,7 +30,7 @@ AI 在首次进入 `{{nameZh}}`（{{nameEn}}）项目时，**必须**将以下�
 #### 3. 常用工作流（learned_skill_experience）
 ```
 {{nameZh}} 常用工作流：
-  - 表结构不清楚 → 使用 get-ddl Skill 自动获取
+  - 表结构不清楚 → 使用 db-query Skill 自动获取
   - 读流程图 → 使用 read-drawio Skill 解析 .drawio
   - 生成 API 测试用例 → 使用 api-auto-test Skill
   - 改码前分析影响 → 使用 GitNexus impact

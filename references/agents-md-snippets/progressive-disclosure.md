@@ -15,7 +15,7 @@ AI 在执行任务时**必须**按以下层次推进，**不能**跳层：
 
 第 2 层（按需加载）:
     - 对应模块的设计方案.md  (在 2.0需求分析/)
-    - 对应模块的 DDL 脚本    (通过 get-ddl 工具)
+    - 对应模块的 DDL 脚本    (通过 db-query 工具)
 
 第 3 层（深度加载）:
     - 调用链相关代码         (通过 GitNexus context/impact)
@@ -43,7 +43,7 @@ AI 在执行任务时**必须**按以下层次推进，**不能**跳层：
 ```
 任务："给订单模块加一个取消接口"
 Step 1: 读 2.0需求分析/订单模块设计方案.md → 提取字段约定
-Step 2: 调 get-ddl 获取 order 表 DDL → 确认字段类型
+Step 2: 调 db-query 获取 order 表 DDL → 确认字段类型
 Step 3: GitNexus context(OrderService) → 看现有方法调用关系
 Step 4: GitNexus impact(cancel) → 确认改动爆炸半径
 Step 5: 编码 → 写单测 → 本地跑通
